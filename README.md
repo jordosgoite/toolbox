@@ -42,7 +42,9 @@ Backend (API): Accesible en http://localhost:3001
 ### Método B: Ejecución Local Tradicional
 Si prefieres ejecutar los proyectos de manera nativa sin contenedores:
 
-1. Iniciar el Backend (Requiere Node 14+)
+```markdown
+#### 1. Iniciar el Backend (Requiere Node 14+)
+```bash
 
 cd backend
 npm install
@@ -59,8 +61,9 @@ npm start
 
 
 
-### Estructura del proyecto:
+### 🔍 Estructura del proyecto:
 
+```text
 toolbox/
 ├── backend/                  # API REST (Node + Express)
 │   ├── src/
