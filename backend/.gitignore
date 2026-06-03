@@ -1,0 +1,11 @@
+# Dependencias
+node_modules/
+npm-debug.log*
+
+# Entorno local y logs
+.env
+logs
+*.log
+
+# Mac OS metadata
+.DS_Store

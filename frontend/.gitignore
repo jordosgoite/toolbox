@@ -1,0 +1,10 @@
+# Dependencias
+node_modules/
+npm-debug.log*
+
+# Compilación de producción
+dist/
+build/
+
+# Mac OS metadata
+.DS_Store
